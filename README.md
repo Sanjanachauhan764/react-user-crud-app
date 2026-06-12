@@ -1,16 +1,63 @@
-# React + Vite
+# React User CRUD Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A User Management Application built using React.js. This project demonstrates CRUD (Create, Read, Update, Delete) operations using React state management and React Hooks.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add New Users
+* View Users List
+* Update Existing Users
+* Delete Users
+* Search Users by Name
+* Total Users Count
+* Clean and Responsive UI
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript (ES6+)
+* CSS
+* React Hooks (useState)
 
-## Expanding the ESLint configuration
+## Project Functionality
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Users can:
+
+* Add a new user with name and email
+* Edit existing user information
+* Delete users from the list
+* Search users by name
+* View total number of users
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+* React Components
+* useState Hook
+* State Management
+* Event Handling
+* Conditional Rendering
+* Array Methods (map, filter)
+* CRUD Operations in React
+* Form Handling
+
+## Project Structure
+
+react-user-crud-app
+
+├── src
+
+│ ├── App.jsx
+
+│ ├── UserCrud.jsx
+
+│ ├── App.css
+
+│ └── main.jsx
+
+## Author
+
+Sanjana Chauhan
+
+Aspiring MERN Stack Developer
